@@ -1,0 +1,104 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  direction: rtl;
+}
+
+/* الشريط الجانبي */
+.sidebar {
+  position: fixed;
+  right: 0;
+  top: 0;
+  width: 180px;
+  height: 100%;
+  background: #ffb6c1;
+  padding-top: 100px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 12px;
+  text-align: center;
+  cursor: pointer;
+}
+
+/* الهيدر */
+.header {
+  background-color: #ffd1dc;
+  padding: 20px;
+  text-align: center;
+  margin-right: 180px;
+}
+
+.header nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.logo {
+  margin-top: 10px;
+}
+
+/* المحتوى */
+.content {
+  margin-right: 180px;
+  padding: 30px;
+  transition: transform 0.3s;
+}
+
+.hero {
+  background: #fef0f5;
+  padding: 40px;
+  text-align: center;
+  border-radius: 12px;
+}
+
+/* معرض الصور */
+.gallery {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.gallery img {
+  width: 30%;
+  border-radius: 10px;
+}
+
+/* أزرار التكبير */
+.zoom-controls {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.zoom-controls button {
+  padding: 10px 20px;
+  margin: 5px;
+  background-color: #ff69b4;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+/* الفوتر */
+.footer {
+  background-color: #ffd1dc;
+  padding: 20px;
+  text-align: center;
+  margin-right: 180px;
+}
+
+/* ❌ عدم التوافق المتعمد مع الهاتف */
+@media (max-width: 768px) {
+  body {
+    width: 1200px; /* يسبب فراغ من اليسار */
+  }
+}

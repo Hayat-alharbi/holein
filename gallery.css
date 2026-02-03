@@ -1,0 +1,83 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    direction: rtl;
+}
+
+/* الهيدر */
+header {
+    background-color: #f8c8dc; /* زهري فاتح */
+    padding: 15px;
+    text-align: center;
+}
+
+.top-nav a {
+    margin: 0 8px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+/* الحاوية */
+.container {
+    display: flex;
+    min-height: 80vh;
+}
+
+/* الشريط الجانبي */
+.sidebar {
+    width: 200px;
+    background-color: #f3f3f3;
+    padding: 15px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar a {
+    display: block;
+    padding: 8px;
+    color: #333;
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    background-color: #ddd;
+}
+
+/* المعرض */
+.gallery {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+    padding: 15px;
+}
+
+/* توحيد أحجام الصور */
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* يمنع التشويه */
+    border-radius: 8px;
+}
+
+/* الفوتر */
+footer {
+    background-color: #eee;
+    text-align: center;
+    padding: 10px;
+}
+
+/* التوافق مع الشاشات الصغيرة */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+}

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>اتصل بنا</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f6f6f6;
+        }
+
+        .contact-container {
+            width: 400px;
+            margin: 60px auto;
+            background-color: #fff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        textarea {
+            resize: none;
+            height: 100px;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 15px;
+            padding: 10px;
+            background-color: #ff9acb;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #ff7fb8;
+        }
+
+        .email {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="contact-container">
+    <h2>اتصل بنا</h2>
+
+    <form action="#" method="post">
+        <label>اسم المرسل</label>
+        <input type="text" name="name">
+
+        <label>البريد الإلكتروني</label>
+        <input type="email" name="email">
+
+        <label>الرسالة</label>
+        <textarea name="message"></textarea>
+
+        <button type="submit" onclick="playSound()">إرسال</button>
+    </form>
+
+    <div class="email">
+        📧 holeinone@google.com
+    </div>
+</div>
+
+<!-- صوت الإرسال -->
+<audio id="sendSound">
+    <source src="https://www.soundjay.com/buttons/sounds/button-3.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+    function playSound() {
+        document.getElementById("sendSound").play();
+        // لا يوجد أي تحقق من الحقول، يتم الإرسال مباشرة
+    }
+</script>
+
+</body>
+</html>

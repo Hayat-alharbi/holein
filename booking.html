@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>صفحة الحجز</title>
+  <link rel="stylesheet" href="booking.css">
+</head>
+<body>
+
+  <!-- شريط التنقل الجانبي -->
+  <aside class="sidebar">
+    <ul>
+      <li>الرئيسية</li>
+      <li>عن المنتجع</li>
+      <li>الملاعب</li>
+      <li>الحزم</li>
+      <li>الحجز</li>
+      <li>الأسئلة الشائعة</li>
+      <li>التقييمات</li>
+      <li>اتصل بنا</li>
+    </ul>
+  </aside>
+
+  <!-- الهيدر -->
+  <header class="header">
+    <nav>
+      <a href="#">الرئيسية</a>
+      <a href="#">عن المنتجع</a>
+      <a href="#">الملاعب</a>
+      <a href="#">الحزم</a>
+      <a href="#">الحجز</a>
+      <a href="#">الفعاليات</a>
+      <a href="#">الصور</a>
+      <a href="#">التواصل</a>
+    </nav>
+    <h1 class="logo">⛳ Golf Resort Booking</h1>
+  </header>
+
+  <!-- المحتوى -->
+  <main class="content">
+    <h2>نموذج حجز الحزم</h2>
+
+    <form id="bookingForm">
+      <label>الاسم</label>
+      <input type="text" id="name">
+
+      <label>البريد الإلكتروني</label>
+      <input type="text" id="email">
+
+      <label>رقم الهاتف</label>
+      <input type="text" id="phone">
+
+      <label>نوع الحزمة</label>
+      <select id="package">
+        <option value="triple">جولة ثلاثية</option>
+        <option value="five">جولة خماسية</option>
+        <option value="relax">استجمام</option>
+      </select>
+
+      <button type="submit">تأكيد الحجز</button>
+    </form>
+
+    <p id="message"></p>
+  </main>
+
+  <!-- الفوتر -->
+  <footer class="footer">
+    <p>© 2026 Golf Resort – جميع الحقوق محفوظة</p>
+  </footer>
+
+  <script src="booking.js"></script>
+</body>
+</html>
